@@ -27,7 +27,7 @@ Google Fonts
 
 Add your deployed project link here:
 
-https://your-live-demo-link.com
+(https://kevin-2810.github.io/SII-Landing-Page/)
 
 📱 Responsive Design
 
